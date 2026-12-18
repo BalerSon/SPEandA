@@ -6,7 +6,7 @@ import string
 import time
 from pathlib import Path
 
-from gen import FIELDS, hash_r
+from generate import FIELDS, hash_r
 
 ALPHABETS = {
     "a": string.ascii_letters + string.digits,
